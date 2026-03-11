@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1773214922027",
+    "username": "ayqnez",
+    "email": "www.ayanpro@gmail.com",
+    "password": "$2b$10$WiUph..nih7doI2WRzunMegDPp/x33yYtwTOhlaOtcDGwN.CT3jXe",
+    "balance": 998.7,
+    "createdAt": "2026-03-11T07:42:02.027Z"
+  },
+  {
+    "id": "1773227988461",
+    "username": "Vasya",
+    "email": "vasya@gmail.com",
+    "password": "$2b$10$/ACqbpwws1arPqgNfn/yxeGKwQ6yGPLMeBs9iT4cng1o0EPI.AgcC",
+    "balance": 998.37,
+    "createdAt": "2026-03-11T11:19:48.461Z"
+  },
+  {
+    "id": "1773233184508",
+    "username": "Amir",
+    "email": "amir@gmail.com",
+    "password": "$2b$10$PWnrMtruJGIliVHo9lNDuea3lwh5yfsulAWspBdvaxln55mpXLnvu",
+    "balance": 1000,
+    "createdAt": "2026-03-11T12:46:24.508Z"
+  },
+  {
+    "id": "1773233517511",
+    "username": "Robotto",
+    "email": "robotto@gmail.com",
+    "password": "$2b$10$urXpVENor6IKU1dvSv6NM.MvEw07llYYte.ZneyUcs8GHBaBltl9G",
+    "balance": 1000,
+    "createdAt": "2026-03-11T12:51:57.511Z"
+  },
+  {
+    "id": "1773240232577",
+    "username": "test",
+    "email": "test@gmail.com",
+    "password": "$2b$10$8qU89Pye5l/tBV1LvRt4y.qKToSzLUriA6pCroYBYowRGykZdqZkO",
+    "balance": 991,
+    "createdAt": "2026-03-11T14:43:52.577Z"
+  },
+  {
+    "id": "1773258213094",
+    "username": "test2",
+    "email": "test2@gmail.com",
+    "password": "$2b$10$Idoe9zPRAoLxgv4XqsDDYOix7zzT1MRw34aD/2Bjg/ZzpPHmQ/t1K",
+    "balance": 998.7,
+    "createdAt": "2026-03-11T19:43:33.094Z"
+  }
+]

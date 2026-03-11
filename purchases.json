@@ -1,0 +1,98 @@
+[
+  {
+    "id": "17732342859736342",
+    "userId": "1773214922027",
+    "username": "ayqnez",
+    "productId": "17732336656206040",
+    "productTitle": "Happy Robot 032",
+    "productImageUrl": "https://odgpke4kpi.ufs.sh/f/pyXD2GmH2ZjoUJALpfYfwkEAKjhc7o8nY5ReWdMHT9vxpzVO",
+    "price": 1.3,
+    "sellerId": "1773233517511",
+    "sellerUsername": "Robotto",
+    "purchasedAt": "2026-03-11T13:04:45.973Z"
+  },
+  {
+    "id": "17732374047756120",
+    "userId": "1773227988461",
+    "username": "Vasya",
+    "productId": "17732205067586462",
+    "productTitle": "The Orbitians",
+    "productImageUrl": "https://odgpke4kpi.ufs.sh/f/pyXD2GmH2ZjoO1XybNW0VJ18zQDlAR3xetqTo2fnhwBc6sdF",
+    "price": 1.63,
+    "sellerId": "1773214922027",
+    "sellerUsername": "ayqnez",
+    "purchasedAt": "2026-03-11T13:56:44.775Z"
+  },
+  {
+    "id": "17732402596788290",
+    "userId": "1773240232577",
+    "username": "test",
+    "productId": "17732336656206040",
+    "productTitle": "Happy Robot 032",
+    "productImageUrl": "https://odgpke4kpi.ufs.sh/f/pyXD2GmH2ZjoUJALpfYfwkEAKjhc7o8nY5ReWdMHT9vxpzVO",
+    "price": 1.3,
+    "sellerId": "1773233517511",
+    "sellerUsername": "Robotto",
+    "purchasedAt": "2026-03-11T14:44:19.678Z"
+  },
+  {
+    "id": "17732402690045299",
+    "userId": "1773240232577",
+    "username": "test",
+    "productId": "17732337224256915",
+    "productTitle": "Dancing Robot",
+    "productImageUrl": "https://odgpke4kpi.ufs.sh/f/pyXD2GmH2ZjopN7UgjmH2Zjoq5R0x4inYOBV1wQmTbhv67UN",
+    "price": 1.4,
+    "sellerId": "1773233517511",
+    "sellerUsername": "Robotto",
+    "purchasedAt": "2026-03-11T14:44:29.004Z"
+  },
+  {
+    "id": "17732402782113601",
+    "userId": "1773240232577",
+    "username": "test",
+    "productId": "17732338302908529",
+    "productTitle": "Colorful Dog",
+    "productImageUrl": "https://odgpke4kpi.ufs.sh/f/pyXD2GmH2ZjowMT87BtS7u2q1ehEBtX8PKUaLzcsFioVTHO0",
+    "price": 3,
+    "sellerId": "1773214922027",
+    "sellerUsername": "ayqnez",
+    "purchasedAt": "2026-03-11T14:44:38.211Z"
+  },
+  {
+    "id": "17732404159245222",
+    "userId": "1773240232577",
+    "username": "test",
+    "productId": "1773228010224156",
+    "productTitle": "Cherry Blossom Girl",
+    "productImageUrl": "https://odgpke4kpi.ufs.sh/f/pyXD2GmH2ZjoWpr8UVNjw3NvkHAY8VRb9MPlcaXhBy1WTiut",
+    "price": 1.3,
+    "sellerId": "1773227988461",
+    "sellerUsername": "Vasya",
+    "purchasedAt": "2026-03-11T14:46:55.924Z"
+  },
+  {
+    "id": "17732407440664529",
+    "userId": "1773240232577",
+    "username": "test",
+    "productId": "17732206922352751",
+    "productTitle": "Space Tales",
+    "productImageUrl": "https://odgpke4kpi.ufs.sh/f/pyXD2GmH2ZjoKFlriXcWuo5MA6f8IOTgdsm1vkcbqFi9hyUQ",
+    "price": 2,
+    "sellerId": "1773214922027",
+    "sellerUsername": "ayqnez",
+    "purchasedAt": "2026-03-11T14:52:24.066Z"
+  },
+  {
+    "id": "17732583520445923",
+    "userId": "1773258213094",
+    "username": "test2",
+    "productId": "17732336656206040",
+    "productTitle": "Happy Robot 032",
+    "productImageUrl": "https://odgpke4kpi.ufs.sh/f/pyXD2GmH2ZjoUJALpfYfwkEAKjhc7o8nY5ReWdMHT9vxpzVO",
+    "price": 1.3,
+    "sellerId": "1773233517511",
+    "sellerUsername": "Robotto",
+    "purchasedAt": "2026-03-11T19:45:52.044Z"
+  }
+]
